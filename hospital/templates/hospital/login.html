@@ -1,0 +1,67 @@
+{% extends "hospital/base.html" %}
+
+{% load static %}
+
+{% block content %}
+
+<section class="login-section">
+
+    <div class="login-container">
+
+        <!-- Left Side -->
+        <div class="login-image">
+
+            <img src="{% static 'hospital/images/login-doctor.jpg' %}" alt="Doctor">
+
+        </div>
+
+        <!-- Right Side -->
+        <div class="login-card">
+
+            <h2>Welcome Back</h2>
+
+            <p>Login to the Hospital Management System</p>
+
+            <form method="POST">
+
+                {% csrf_token %}
+
+                <div class="input-group">
+
+                    <label>Username</label>
+
+                    <input
+                        type="text"
+                        name="username"
+                        placeholder="Enter Username"
+                        required
+                    >
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Password</label>
+
+                    <input
+                        type="password"
+                        name="password"
+                        placeholder="Enter Password"
+                        required
+                    >
+
+                </div>
+
+                <button type="submit" class="login-submit">
+                    Login
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

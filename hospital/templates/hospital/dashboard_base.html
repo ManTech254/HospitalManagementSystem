@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{% static 'hospital/css/dashboard.css' %}">
+</head>
+<body>
+    {% include "hospital/includes/sidebar.html" %}
+    <div class="main-content">
+        {% include "hospital/includes/topbar.html" %}
+
+        <div class="page-content">
+            {% block content %}
+            {% endblock %}
+        </div>
+    </div>
+</body>
+</html>
